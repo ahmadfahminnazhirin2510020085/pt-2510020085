@@ -1,0 +1,28 @@
+P01 — Dasar Pemrograman
+Saya menggunakan ChatGPT untuk memahami dasar C++, menjelaskan kode yang belum saya pahami, dan membantu mencari solusi ketika program mengalami error.
+P02 — SiNilai v0.1
+Saya menggunakan ChatGPT untuk memahami tipe data, mengerjakan program SiNilai v0.1, dan belajar menggunakan Git serta GitHub.
+P03 — Ekspresi dan Operator Aritmetika
+Saya menggunakan ChatGPT untuk memahami operator aritmetika, mengerjakan TODO SiNilai v0.2, dan memeriksa perhitungan nilai akhir.
+Pemeriksaan Hasil AI
+Saya mencoba menjalankan program sendiri di VS Code dan mencocokkan hasilnya dengan modul. Jika ada error, saya memeriksa pesan dari compiler dan memperbaiki kode.
+P04 — SiNilai v0.3
+Saya menggunakan ChatGPT untuk membantu mengerjakan TODO, seperti menentukan huruf mutu, status kelulusan, dan keterangan. Saya juga belajar memahami if-else, bool, dan switch.
+P05 — SiNilai v0.4
+AI yang digunakan: ChatGPT.
+
+Prompt: Saya meminta bantuan untuk mengerjakan TODO menggunakan perulangan do-while dan for, memeriksa perhitungan nilai, serta mengatasi error saat menjalankan program di Git Bash.
+
+Umpan balik AI: ChatGPT memberikan contoh kode dan menjelaskan cara kerja perulangan serta perhitungan nilai.
+
+Cara memeriksa: Saya mencoba kode tersebut di compiler dan memeriksa apakah hasilnya sudah sesuai dengan modul.
+P06 — SiNilai v0.5
+AI yang digunakan: ChatGPT.
+
+Untuk apa: Membantu memahami perulangan bersarang, break, continue, dan mengerjakan TODO untuk menghitung rata-rata kelas, nilai tertinggi, serta sebaran huruf mutu.
+
+Cara memeriksa: Saya menjalankan program menggunakan contoh_masukan.txt dan mencocokkan hasilnya dengan modul.
+P07 — SiNilai v0.6
+AI yang digunakan: ChatGPT.
+
+Prompt: Saya meminta bantuan untuk mengerjakan TODO, terutama validasi jumlah mahasiswa, nama, dan nilai. Saya juga bertanya tentang penggunaan getline(), cin.clear(), dan cin.ignore().
