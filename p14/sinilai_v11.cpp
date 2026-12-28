@@ -337,7 +337,7 @@ void hitungSebaran(const Mahasiswa daftar[], int jumlah, int& a, int& b, int& c,
 // Memuat daftar dari berkas: satu mahasiswa per baris "npm nilai_akhir huruf nama".
 // Mengembalikan banyaknya kotak terisi; 0 kalau berkas belum ada.
 int muatDaftar(Mahasiswa daftar[], string nama_berkas) {
-    ifstream berkas(nama_berkas);
+    ifstream berkas(nama_berkas.c_str());
     if (!berkas.is_open()) {
         return 0;
     }
@@ -358,7 +358,7 @@ int muatDaftar(Mahasiswa daftar[], string nama_berkas) {
 
 // Menyimpan seluruh daftar, menimpa isi lama. Nama paling akhir karena boleh berspasi.
 bool simpanDaftar(const Mahasiswa daftar[], int jumlah, string nama_berkas) {
-    ofstream berkas(nama_berkas);
+    ofstream berkas(nama_berkas.c_str());
     if (!berkas.is_open()) {
         return false;
     }
